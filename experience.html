@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Experience</title>
+  <!-- Link CSS file -->
+  <link rel="stylesheet" href="style.css">
+  <!-- Link Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+  <header>
+    <h1 class="logo">Portfolio</h1>
+    <nav>
+      <a href="index.html" style="--i:1;">Home</a>
+      <a href="education.html" style="--i:2;">Education</a>
+      <a href="experience.html" style="--i:3;">Experience</a>
+      <a href="skill.html" style="--i:4;">Skills</a>
+      <a href="project.html" style="--i:5 ;">Project</a>
+    </nav>
+    <a href="contact.html" style="--i:6; color: white; font-size: 20px;" class="btn">Contact</a>
+
+  </header>
+
+  <section class="experience">
+    <div class="experience-box">
+      <h2>My Experience</h2>
+      <div class="experience-item">
+        <h3 style="  color: #ff5722; margin-bottom: 20px;">SEIP Program</h3>
+        <p><strong>Organization:</strong> BASIS Institute of Technology & Management (BITM)</p>
+        <p><strong>Program:</strong> Skills for Employment Investment Program (SEIP)</p>
+        <p><strong>Duration:</strong> 3-month course [August 18, 2023 - October 16, 2023]</p>
+      </div>
+      <div class="experience-item">
+        <h3 style="  color: #ff5722; margin-bottom: 20px;">WSDA Program</h3>
+        <p><strong>Program:</strong> Professional English Communication Skills Training</p>
+        <p><strong>Duration:</strong> 1-week course [September 7, 2023 - September 14, 2023]</p>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    let btn = document.querySelector(".btn");
+    let body = document.querySelector("body");
+
+    btn.onclick = () => {
+      body.classList.toggle("active");
+    }
+  </script>
+</body>
+
+</html>

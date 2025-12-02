@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skills</title>
+  <!-- Link CSS file -->
+  <link rel="stylesheet" href="style.css">
+  <!-- Link Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+  <header>
+    <h1 class="logo">Portfolio</h1>
+    <nav>
+      <a href="index.html" style="--i:1;">Home</a>
+      <a href="education.html" style="--i:2;">Education</a>
+      <a href="experience.html" style="--i:3;">Experience</a>
+      <a href="skill.html" style="--i:4;">Skills</a>
+      <a href="project.html" style="--i:5 ;">Project</a>
+    </nav>
+    <a href="contact.html" style="--i:6; color: white; font-size: 20px;" class="btn">Contact</a>
+  </header>
+
+  <section class="skills">
+    <div class="skills-box">
+      <h2 style="color: black;">My Skills</h2>
+      <div class="skills-item">
+        <h3><span class="bold">Languages:</span> Python, C, C++, Java, Dart</h3>
+      </div>
+      <div class="skills-item">
+        <h3><span class="bold">Web Development:</span> HTML5, CSS5, Bootstrap, React.js, PHP & Laravel</h3>
+      </div>
+      <div class="skills-item">
+        <h3><span class="bold">Mobile App Development:</span> Flutter (beginner)</h3>
+      </div>
+      <div class="skills-item">
+        <h3><span class="bold">Technologies:</span> Firebase</h3>
+      </div>
+      <div class="skills-item">
+        <h3><span class="bold">Version Control:</span> Git, GitHub</h3>
+      </div>
+      <div class="skills-item">
+        <h3><span class="bold">Database:</span> MongoDB, MySQL</h3>
+      </div>
+      <div class="skills-item">
+        <h3><span class="bold">Soft Skills:</span> Communication, Time management, Teamwork, and Collaboration</h3>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    let btn = document.querySelector(".btn");
+    let body = document.querySelector("body");
+
+    btn.onclick = () => {
+      body.classList.toggle("active");
+    }
+  </script>
+</body>
+
+</html>

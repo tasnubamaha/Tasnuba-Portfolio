@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <!---link file css-->
+  <link rel="stylesheet" href="style.css">
+  <!--link font awesome-->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+  <header>
+    <h1 class="logo">Portfolio</h1>
+    <nav>
+      <a href="index.html" style="--i:1 ;">Home</a>
+      <a href="education.html" style="--i:2 ;">Education</a>
+      <a href="experience.html" style="--i:3 ;">Experience</a>
+      <a href="skill.html" style="--i:4 ;">Skill</a>
+      <a href="project.html" style="--i:5 ;">Project</a>
+    </nav>
+    <a href="contact.html" style="--i:6 ; color: white; font-size: 20px;" class="btn">Contact</a>
+  </header>
+ 
+  <section class="about">
+    <div class="about-container">
+      <h2>About Me</h2>
+      <div class="bio">
+        <p style="color: white;">Hello! I'm <strong>Tasnuba Razzak</strong>, a passionate and driven front-end developer with a strong background in web development, UI/UX design, and mobile app development. I hold a Bachelor of Science in Computer Science and Engineering from East Delta University, Chittagong, Bangladesh.</p>
+        
+        <p style="color: white;">I specialize in creating user-friendly, interactive, and responsive websites and applications. My skill set includes technologies such as HTML5, CSS3, JavaScript, React.js, and Flutter. I’m also familiar with tools like Firebase for back-end support and Git/GitHub for version control. I am constantly learning and evolving in the tech world, driven by a desire to build projects that make a difference.</p>
+
+        <p style="color: white;">Outside of coding, I enjoy engaging in various extracurricular activities that enhance my personal and professional growth. These include:</p>
+        
+        <ul>
+          <li><strong>English Olympiad (Campus Ambassador)</strong> – 2022: Promoted and represented the English Olympiad event within my university.</li>
+          <li><strong>Swimming</strong>: A fun and relaxing activity that keeps me physically fit.</li>
+          <li><strong>Piano Playing</strong>: I have a passion for music and enjoy playing the piano in my free time.</li>
+          <li><strong>Duolingo Student</strong>: Actively improving my language skills through the Duolingo platform.</li>
+        </ul>
+
+        <p style="color: white;">I’m an enthusiastic team player who thrives in collaborative environments. I am always excited to learn new skills and technologies, and I am looking forward to contributing my expertise to innovative projects. Feel free to connect with me if you are looking for a passionate developer with a strong work ethic and diverse skill set.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2024 Tasnuba Razzak. All rights reserved.</p>
+  </footer>
+  <script>
+    let btn = document.querySelector(".btn");
+    let body = document.querySelector("body");
+
+    btn.onclick = () =>{
+      body.classList.toggle("active")
+    }
+  </script>
+</body>
+
+</html>

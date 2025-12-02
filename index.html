@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <!---link file css-->
+  <link rel="stylesheet" href="style.css">
+  <!--link font awesome-->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+  <header>
+    <h1 class="logo">Portfolio</h1>
+    <nav>
+      <a href="index.html" style="--i:1 ;">Home</a>
+      <a href="education.html" style="--i:2 ;">Education</a>
+      <a href="experience.html" style="--i:3 ;">Experience</a>
+      <a href="skill.html" style="--i:4 ;">Skill</a>
+      <a href="project.html" style="--i:5 ;">Project</a>
+    </nav>
+    <a href="contact.html" style="--i:6 ; color: white; font-size: 20px;" class="btn">Contact</a>
+  </header>
+  <section class="Home">
+    <div class="content">
+      <div class="link">
+        <a href="https://github.com/tasnubamaha " style="--e:5;"><i class="fa-brands fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/tasnuba-razzak-89a736207/" style="--e:7;" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="https://mail.google.com/mail/u/1/#inbox?compose=CllgCHrjDZgmzXtvtDbwZRjWzpsGZprVLQLGGnVkmLZdsHsCXxhssQLHnlcSdThfSTRfcczTqrg" style="--e:8;"><i class="fa-solid fa-envelope"></i></a>
+
+      </div>
+      <h1>Tasnuba Razzak</h1>
+      <p>I’m a passionate front-end developer with a keen eye
+        <br> for design and a strong commitment to creating engaging, user-centric experiences. 
+      </p>
+      <a href="about.html" class="btn">Read About Me </a>
+    </div>
+
+  </section>
+  <script>
+    let btn = document.querySelector(".btn");
+    let body = document.querySelector("body");
+
+    btn.onclick = () =>{
+      body.classList.toggle("active")
+    }
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skills</title>
+  <!-- Link CSS file -->
+  <link rel="stylesheet" href="style.css">
+  <!-- Link Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+  <header>
+    <h1 class="logo">Portfolio</h1>
+    <nav>
+      <a href="index.html" style="--i:1;">Home</a>
+      <a href="education.html" style="--i:2;">Education</a>
+      <a href="experience.html" style="--i:3;">Experience</a>
+      <a href="skill.html" style="--i:4;">Skills</a>
+      <a href="project.html" style="--i:5 ;">Project</a>
+    </nav>
+    <a href="contact.html" style="--i:6 ; color: white; font-size: 20px;" class="btn">Contact</a>
+  </header>
+
+  <section class="projects">
+    <div class="projects-box" style="margin-top: 60px;">
+      <h2 style="text-align: center;">My Projects</h2>
+
+      <!-- E-Cafe Project -->
+     <div style="display: flex; margin-top: 30px; gap: 50px;">
+        <div class="project-item">
+            <img src="coffee.webp" alt="E-Cafe Project" class="project-img">
+        </div>
+            <div>
+                <h3 style="color: #ff5722;">E-Cafe Project - Online Coffee Shop</h3>
+            <p style="margin-top: 10px;"><strong>September 2022</strong></p>
+            <ul style="margin-top: 10px;">
+              <li>Flutter, Dart, Django</li>
+              <li>Developed Rest API with Django to handle CRUD operations</li>
+              <li>Teamwork</li>
+            </ul>
+            </div>
+    
+     </div>
+      <!-- E-commerce Websites -->
+      <div style="display: flex; margin-top: 30px; gap: 50px;">
+        <div class="project-item">
+            <img src="abca4c51c7e166b2980105b5e98b7ac2.jpg" alt="E-commerce Websites" class="project-img">
+        </div>
+           <div>
+            <h3 style="color: #ff5722;">E-commerce Website</h3>
+            <p style="margin-top: 10px;"><strong>August 2023</strong></p>
+            <ul style="margin-top: 10px;">
+              <li>PHP Development</li>
+              <li>Laravel Framework</li>
+              <li>Database Integration</li>
+              <li>Developed fully functional e-commerce websites as part of the SEIP Program through BASIS Institute of Technology & Management (BITM) using Laravel.</li>
+            </ul>
+           </div>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    let btn = document.querySelector(".btn");
+    let body = document.querySelector("body");
+
+    btn.onclick = () => {
+      body.classList.toggle("active");
+    }
+  </script>
+</body>
+
+</html>
